@@ -1,0 +1,7 @@
+﻿  FileName.cpp
+C:\Users\User\source\repos\kurs\kurs\FileName.cpp(72,22): warning C4244: инициализация: преобразование "unsigned __int64" в "float", возможна потеря данных
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 1197 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  kurs.vcxproj -> C:\Users\User\source\repos\kurs\x64\Release\kurs.exe
